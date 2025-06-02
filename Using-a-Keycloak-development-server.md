@@ -15,10 +15,6 @@ docker create --name keycloak_ccm --publish 8080:8080 --env KC_BOOTSTRAP_ADMIN_U
 
 They you can start that container with
 
-## Starting the Keycloak development server
-
-Simply run
-
 ```
 docker start keycloak_ccm
 ```
